@@ -28,17 +28,7 @@ Python과 Java를 중심으로 백엔드 개발과 AI 서비스 개발 경험을
 
 `Python` `FastAPI` `React` `vLLM` `LlamaIndex` `Chroma` `Kubernetes(k3s)`
 
-### 02. [LAND-IN](https://github.com/KDT-3Team-BlockchainTest/land-in)
-**블록체인 기반 방문 인증 및 리워드 서비스**  
-`2026.05` · 4인 팀 프로젝트 · 백엔드 및 블록체인 연동 담당
-
-- Spring Boot 기반 NFC 방문 인증, Polygon NFT 발행, Hyperledger Fabric 방문 기록 및 포인트 지급 흐름 구현
-- 포인트 적립·사용 및 QR 결제 처리 등 핵심 비즈니스 로직 구현
-- 블록체인 원장과 서비스 DB 연동 및 모바일·웹 기능 연동
-
-`Java` `Spring Boot` `MySQL` `Polygon` `Hyperledger Fabric` `React` `React Native`
-
-### 03. [텔레오퍼레이션 · 강화학습 그리퍼 제어 시스템](https://github.com/devLkb/KDT_1_AX_rtauto)
+### 02. [텔레오퍼레이션 · 강화학습 그리퍼 제어 시스템](https://github.com/devLkb/KDT_1_AX_rtauto)
 **정밀 조립 공정 AX 전환을 위한 지역기업 연계 로봇 제어 프로젝트**  
 `2026.06.24 – 2026.07.24` · 5인 팀 프로젝트 · (주)알티자동화 연계
 
@@ -53,6 +43,16 @@ Python과 Java를 중심으로 백엔드 개발과 AI 서비스 개발 경험을
 | 손끝 고주파 속도 | 31.9cm/s → **3.3cm/s** |
 
 `Python` `C#` `Unity` `MediaPipe` `OpenCV` `ML-Agents`
+
+### 03. [LAND-IN](https://github.com/KDT-3Team-BlockchainTest/land-in)
+**블록체인 기반 방문 인증 및 리워드 서비스**  
+`2026.05` · 4인 팀 프로젝트 · 백엔드 및 블록체인 연동 담당
+
+- Spring Boot 기반 NFC 방문 인증, Polygon NFT 발행, Hyperledger Fabric 방문 기록 및 포인트 지급 흐름 구현
+- 포인트 적립·사용 및 QR 결제 처리 등 핵심 비즈니스 로직 구현
+- 블록체인 원장과 서비스 DB 연동 및 모바일·웹 기능 연동
+
+`Java` `Spring Boot` `MySQL` `Polygon` `Hyperledger Fabric` `React` `React Native`
 
 ## Tech Stack
 
